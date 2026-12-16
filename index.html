@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teamomiamor</title>
+    <!-- Fuentes bonitas de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #691f1f;
+            --card-bg: #e3c7d4;
+            --text-color: #4a2535;
+            --accent-color: #550e4d;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Quicksand', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            transition: background-color 0.5s ease, color 0.5s ease;
+        }
+
+ 
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            max-width: 650px;
+            width: 100%;
+            border-radius: 25px;
+            padding: 40px 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+        }
+
+        .photo-frame {
+            width: 240px;
+            height: 240px;
+            margin: 0 auto 25px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid var(--accent-color);
+            box-shadow: 0 8px 20px rgba(255, 77, 109, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.05);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-family: 'Quicksand', sans-serif;
+            font-size: 3rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            outline: none;
+        }
+
+        .love-text {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            white-space: pre-line;
+            outline: none;
+        }
+
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            outline: none;
+        }
+
+        
+
+      
+
+       
+
+       
+    </style>
+</head>
+<body>
+
+    <!-- Tarjeta Principal -->
+    <div class="card">
+        <div class="photo-frame">
+            <!-- Imagen por defecto (puedes cambiarla desde el panel) -->
+            <img id="coupleImage" src="https://i.pinimg.com/736x/65/be/f3/65bef3550a21ea0f00aff19cf0789e3f.jpg" alt="Nosotros">
+
+        </div>
+        <h6>estossomosnosotros</h6>
+        <h1 id="titleText">Hola me gustas yy te amo yy yyy yyyyyy</h1>
+
+        <div class="love-text" id="bodyText">
+            Te amo hoy, mañana y siempre jiji.
+        </div>
+
+        <div class="signature" id="signatureText">Con todo mi amor</div>
+
+
+    </div>
+
+    
+
+   
+
+   
